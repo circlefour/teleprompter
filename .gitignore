@@ -1,0 +1,4 @@
+load[0-9]*.js
+*.txt
+*.swp
+*.swo
